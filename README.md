@@ -102,6 +102,7 @@ Papers are fetched from [**OpenAlex**](https://openalex.org) (primary, 100K req/
 <!-- HISTORY_START -->
 | Date | Report | Data |
 |---|---|---|
+| 2026-12-01 | [Report](archives/2026-12-01/report.md) | [JSON](archives/2026-12-01/data.json) |
 | 2026-11-24 | [Report](archives/2026-11-24/report.md) | [JSON](archives/2026-11-24/data.json) |
 | 2026-11-10 | [Report](archives/2026-11-10/report.md) | [JSON](archives/2026-11-10/data.json) |
 | 2026-11-03 | [Report](archives/2026-11-03/report.md) | [JSON](archives/2026-11-03/data.json) |
