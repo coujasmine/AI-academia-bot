@@ -1,0 +1,1380 @@
+[
+  {
+    "title": "The Company They Keep: When Physicians Resist Delegitimation of Their Professional Logic and Embrace Entrepreneurship",
+    "authors": [
+      "Jiang Bian",
+      "Riitta Katila"
+    ],
+    "abstract": "How do professionals respond when they face external delegitimation of a long-standing institutional logic? Prior studies have offered mixed and contradictory answers. We suggest a possible breakthrough by theorizing that such delegitimation does not simply weaken a contested logic uniformly. Instead, we propose that autonomous professionals’ reactions to external delegitimation reflect a heterogeneous pattern: Those whose professional identities are more deeply embedded in the contested logic likely resist its decline, while those with weaker ties likely accept it. Leveraging a quasi-natural experiment enabled by the staggered enactment of regulatory “sunshine laws” in some U.S. states from 2002 to 2013, we examine how regulators challenged physicians’ involvement as experts in medical device ventures, and trace the subsequent changes in physician–venture relationships. We observe that following the laws’ enactment, significant declines occurred in venture involvement by some types of physicians more than others. We highlight, as a possible mechanism, variations in identity threat according to physicians’ prior exposure to the contested logic. We find that ultimately, unintended regulatory consequences followed, including the de-emphasis of junior and academic physicians, the consolidation of physicians into physician-founded firms, and unexpected declines in ventures’ research and development (R&D) and innovation. With these findings, we demonstrate how entrepreneurship and innovation are a social product, not just an economic one.",
+    "journal_name": "Administrative Science Quarterly",
+    "journal_abbr": "ASQ",
+    "publication_date": "2026-12-26",
+    "doi": "https://doi.org/10.1177/00018392261511901",
+    "url": "https://openalex.org/W7254781817",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Management and Organizational Studies",
+      "Entrepreneurship Studies and Influences",
+      "Innovation and Knowledge Management"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "The Hedging Cost Channel of Monetary Policy Transmission: Evidence from Cross-Border Bond Flows",
+    "authors": [
+      "Ahmed Ahmed",
+      "Boris Hofmann",
+      "Martin Schmitz"
+    ],
+    "abstract": "This paper uses security-level data from euro area investment funds to analyze how foreign investors adjust their bond portfolios in response to US monetary policy. When US policy tightens, FX hedging mandates dampen funds’ allocation to US dollar bonds and tilt their remaining dollar holdings toward higher-yielding, lower-rated investment-grade securities. This reversal of the classical risk-taking channel, in which tightening dampens reach for yield, is our main contribution. This pattern is consistent with a hedging-cost channel. Because funds roll short-term currency hedges, tightening raises hedging costs while the US yield curve typically flattens. When the US yield curve flattens relative to the euro curve, hedged yields on safer dollar bonds fall relative to comparable euro bonds. Finally, we provide suggestive evidence that purchases by funds with FX hedging mandates are followed by greater credit-spread compression than purchases by funds without such mandates, particularly when US policy rates are high.",
+    "journal_name": "Review of Finance",
+    "journal_abbr": "RoF",
+    "publication_date": "2026-12-26",
+    "doi": "https://doi.org/10.1093/rof/rfag062",
+    "url": "https://openalex.org/W4213036041",
+    "open_access": true,
+    "cited_by_count": 11,
+    "topics": [
+      "Global Financial Crisis and Policies",
+      "Financial Markets and Investment Strategies",
+      "Monetary Policy and Economic Impact"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: Bayesian Machine Learning Approach for Modeling Dynamic Consumer Preferences",
+    "authors": [
+      "H. L. Lin",
+      "Kohei Onzo",
+      "Asim Ansari"
+    ],
+    "abstract": "Predicting consumer preferences in dynamic markets is crucial in marketing. Existing methods for modeling dynamic heterogeneity either use restrictive individual-level preference trajectories or, as in recent Gaussian process-based approaches, induce unimodal population heterogeneity distributions. This can prevent them from capturing the growth, decline, or divergence of consumer segments over time. We introduce a novel Bayesian nonparametric machine learning framework that leverages a dependent Dirichlet process to overcome these constraints. Our approach combines Dirichlet processes and Gaussian processes to flexibly model a collection of temporally correlated population distributions, capturing preference trajectories and possible multimodal population heterogeneity. In simulations with multimodal population distributions, our model recovers parameters more accurately than a state-of-the-art GP benchmark. It also improves holdout choice prediction accuracy significantly. In addition, our model's performance is comparable to that of the benchmark when data originate from the benchmark. An application to IRI scanner data spanning the Great Recession shows that our model improves future purchase prediction accuracy compared to the benchmark and provides own-price elasticity estimates that are smaller in magnitude. Finally, we show that coupon targeting strategies based on our model can generate higher profits across categories.",
+    "journal_name": "Journal of Marketing Research",
+    "journal_abbr": "JMR",
+    "publication_date": "2026-12-25",
+    "doi": "https://doi.org/10.1177/00222437261522405",
+    "url": "https://openalex.org/W7254799972",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Consumer Market Behavior and Pricing",
+      "Bayesian Methods and Mixture Models",
+      "Economic and Environmental Valuation"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: The Price of Time: Booking Decisions and Customer Perceptions under Dynamic Pricing in On-Demand Services",
+    "authors": [
+      "Nil Karacaoglu"
+    ],
+    "abstract": "On-demand platforms use dynamic pricing to balance supply and demand. When demand exceeds supply, customers may face higher prices, longer waits, or no available service. Booking decisions capture the immediate revenue impact of these policies, but they do not always reflect their effect on customer satisfaction, which influences repeat use. In experiments that simulate ride requests, I randomly vary the dynamic price multiplier, waiting time, and service availability and examine booking choices, fairness perceptions, and satisfaction. Higher prices, longer waits, and service unavailability reduce both booking probability and satisfaction, and some participants prefer no ride to one at an extreme price. Fairness perceptions mediate 71% of the price multiplier's effect on satisfaction, compared with about half of the effects of waiting time and service unavailability. Customers also differ in how much they are willing to pay for a shorter wait. Platforms can respond to this heterogeneity by offering different price and waiting time combinations. In follow-up experiments, I find that the relationship among menu size, trade-offs between price and waiting time, and customer satisfaction is nuanced. These results suggest that platforms should track customer perceptions alongside bookings when implementing dynamic pricing policies or deciding whether to add a service tier.",
+    "journal_name": "Production and Operations Management",
+    "journal_abbr": "POM",
+    "publication_date": "2026-12-25",
+    "doi": "https://doi.org/10.1177/10591478261522672",
+    "url": "https://openalex.org/W7254777135",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Supply Chain and Inventory Management",
+      "Digital Platforms and Economics",
+      "Consumer Market Behavior and Pricing"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Staying engaged or distancing? Well-being trajectories and continued entrepreneurial engagement among academic entrepreneurs",
+    "authors": [
+      "Giorgia Scartozzi",
+      "Argyro Nikiforou",
+      "Francesco Rosati",
+      "Einar Rasmussen"
+    ],
+    "abstract": "Academic entrepreneurs develop ventures alongside their research careers, exposing them to competing demands and opportunities that may affect their well-being and entrepreneurial engagement. Yet we know relatively little about how successive well-being experiences and entrepreneurs' responses to them shape continued entrepreneurial engagement over time. Drawing on 101 diary entries and 24 interviews with 12 academic entrepreneurs, we identify three distinct well-being trajectories—thriving, rollercoaster, and declining—that emerge as earlier experiences and entrepreneurs' responses reshape the demands and resources surrounding subsequent experiences. Across these trajectories, perceived control is maintained, repeatedly restored, or progressively eroded, helping explain why some entrepreneurs remain engaged despite recurring adversity, whereas others increasingly distance themselves from entrepreneurship. Our findings suggest that continued entrepreneurial engagement depends less on consistently high well-being or the absence of adversity than on entrepreneurs' ability to maintain or repeatedly restore a sense of control over their circumstances. Importantly, improved well-being is not necessarily accompanied by greater entrepreneurial involvement. Restoring a sense of control and protecting well-being may involve reducing entrepreneurial responsibilities to sustain engagement over time or distancing oneself from entrepreneurship. Our study advances a temporal understanding of continued entrepreneurial engagement by showing how successive well-being experiences and changes in perceived control shape entrepreneurial involvement over time.",
+    "journal_name": "Journal of Business Venturing",
+    "journal_abbr": "JBV",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.jbusvent.2026.106686",
+    "url": "https://openalex.org/W7254289784",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Entrepreneurship Studies and Influences",
+      "Job Satisfaction and Organizational Behavior",
+      "Migration, Ethnicity, and Economy"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "User innovators' unfairness perceptions when firms commercialize their innovations",
+    "authors": [
+      "Tuong-Vi Sophie Quach",
+      "Nikolaus Franke"
+    ],
+    "abstract": "Many user innovators freely reveal their innovations, yet sometimes perceive firms' subsequent commercialization of these innovations as unfair, even when firms seek to reward their contributions. Drawing on organizational justice theory and relational models theory, we develop a conceptual framework that moves beyond explanations focusing on insufficient appreciation. We distinguish between two dimensions of appreciation: its level, referring to how strongly firms acknowledge users' contributions, and its form, referring to the relational logic according to which appreciation is expressed. Mismatches between firms' appreciation behavior and user innovators' expectations give rise to three qualitatively distinct types of unfairness perceptions. Exploitation unfairness arises when firms provide insufficient appreciation within a shared relational model. Transgression unfairness arises when firms apply a market logic while users expect a community relationship, thereby violating users' communal values. Moral constriction unfairness occurs when firms apply a community logic while users expect a market relationship, invoking norms that constrain users' perceived ability to claim individual compensation. Importantly, higher levels of appreciation may even reinforce perceived unfairness when appreciation is expressed in a misaligned relational form. Our framework advances user innovation research by identifying distinct mechanisms underlying fairness perceptions in the commercialization of user innovations. It extends organizational justice research by identifying relational misalignment as a source of perceived unfairness and contributes to relational models theory by explaining why different directions of relational mismatch may give rise to qualitatively different fairness perceptions.",
+    "journal_name": "Research Policy",
+    "journal_abbr": "RP",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.respol.2026.105691",
+    "url": "https://openalex.org/W4416124623",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Open Source Software Innovations",
+      "Innovation and Knowledge Management",
+      "Service and Product Innovation"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Visa uncertainty and the selection of skilled immigrant workers: Evidence from the H-1B lotteries",
+    "authors": [
+      "Ashlee Li"
+    ],
+    "abstract": "As global competition for talent intensifies, understanding how immigration policy shapes the pool of incoming foreign workers has become central to national competitiveness. This paper examines how visa uncertainty affects the selection and sorting of high-skilled immigrants in the U.S. H-1B program. I develop a multidestination migration framework with admission uncertainty, which predicts that rationing screens out lower-skilled workers while deterring top talent with strong outside options. Exploiting the H-1B lotteries, I find that visa uncertainty reduces average worker quality, proxied by wages, by 4.0 percent. Quantile estimates trace the predicted double-truncation pattern: wages rise at the bottom of the distribution, change little near the middle, and fall sharply toward the top. This pattern recurs within education, occupation, and employer groups and is strongest among bachelor’s-degree workers, workers in computer-related occupations, and high-volume sponsors. These findings show that visa rationing does more than limit the number of skilled immigrants admitted. The upper-tail losses are broad-based, extending to advanced-degree holders and workers in innovation-related occupations. They underscore the importance of accounting for selection when designing skilled-immigration policy.",
+    "journal_name": "Research Policy",
+    "journal_abbr": "RP",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.respol.2026.105692",
+    "url": "https://openalex.org/W7118658900",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Migration and Labor Dynamics",
+      "Migration, Refugees, and Integration",
+      "Occupational and Professional Licensing Regulation"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "A new method for the early detection of important inventions",
+    "authors": [
+      "Thomas Kemeny",
+      "Sergio Petralia",
+      "Michael Storper"
+    ],
+    "abstract": "We develop a method for early detection of important inventions by tracking how quickly technical concepts diffuse across patent texts. Using natural language processing on approximately 10 million patents granted by the USPTO (1920–2024), we show that such inventions can be identified by the presence of fast-diffusing concepts. Our method produces predictions closely aligned with frontier measures of patent novelty, significance, breakthroughs, and economic value — including the rare, groundbreaking inventions that define a technology’s trajectory — but does so significantly earlier than existing methods allow.",
+    "journal_name": "Research Policy",
+    "journal_abbr": "RP",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.respol.2026.105693",
+    "url": "https://openalex.org/W7131847066",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Intellectual Property and Patents",
+      "scientometrics and bibliometrics research",
+      "Firm Innovation and Growth"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Stability without certainty: Firm R&D choices and bureaucratic science, technology, and innovation activity amidst military coups",
+    "authors": [
+      "Natharat Mongkolsinh",
+      "Adam Koling",
+      "Daniel Erian Armanios"
+    ],
+    "abstract": "How does political turmoil that enhances stability but increases uncertainty impact R&D investments? Prior studies tend to conflate stability with certainty when analyzing firm R&D behavior amidst political turmoil. We deploy a mixed methods approach that combines firm and bureaucratic perspectives to analyze R&D activity in the context of Thailand's 2014 military coup. From the firm perspective, we quantitatively analyze a nationwide Thai firm R&D survey. From the bureaucratic perspective, we qualitatively analyze elite interviews with key decision-makers in Thailand's science, technology, and innovation (STI) policy apparatus during the coup. We find that firms are associated with sustained, post-coup increases in R&D investment that are more reversible (i.e., variable) to de-risk such investments amidst this political uncertainty. We find that bureaucrats engage in what we term restructuration, whereby they use the coup as an “occasion” to expand their institutional footprint. We use these findings to propose a unified framework that integrates the prevailing view that political turmoil can bring harm with our study's findings that turmoil may also present opportunities in ways that combine both bureaucratic and firm activity. In so doing, we contribute to the literature around firm R&D and STI bureaucracy amidst political uncertainty.",
+    "journal_name": "Research Policy",
+    "journal_abbr": "RP",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.respol.2026.105684",
+    "url": "https://openalex.org/W7254320939",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Innovation Policy and R&D",
+      "Research, Science, and Academia",
+      "Firm Innovation and Growth"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Greening the host economy: Empirical evidence on knowledge spillovers from renewable energy FDI",
+    "authors": [
+      "Vito Amendolagine",
+      "Roberta Rabellotti",
+      "Dalila Ribaudo"
+    ],
+    "abstract": "The global green transition hinges on the rapid international diffusion of renewable energy technologies, yet the precise channels facilitating cross-border green knowledge transfer remain understudied. This paper investigates how Green Foreign Direct Investment (GFDI) fosters localized green knowledge spillovers within host economies. Utilizing a novel patent-investor dataset covering 1309 GFDIs across 66 countries from 1997 to 2020, we track spillovers by analysing forward citations of foreign investors' green patents by local inventors in host countries. Our empirical results show that higher GFDI activity significantly increases forward citations to multinational enterprises' (MNEs) renewable energy patents, suggesting that green investments actively drive international knowledge diffusion. We find that this spillover effect is moderated by geography and technology type: spillovers are intensified across greater geographic distances and are more pronounced in wind power technologies than in solar. Furthermore, a comparative analysis against non-green FDI underscores the distinct role of green investments in enriching local knowledge ecosystems. To address endogeneity, we employ a shift-share instrumental variable approach à la Bartik (1991), providing evidence in favour of the robustness of our core findings. Overall, this study offers novel empirical evidence on MNE-driven technology transfer and delivers key policy insights for leveraging foreign investment to accelerate global decarbonization.",
+    "journal_name": "Research Policy",
+    "journal_abbr": "RP",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1016/j.respol.2026.105697",
+    "url": "https://openalex.org/W7254362527",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "International Business and FDI",
+      "Energy and Environmental Sustainability",
+      "Intellectual Property and Patents"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Dancing to the Same Tune: Commonality in Securities Lending Fees",
+    "authors": [
+      "Spencer Andrews",
+      "Christian T. Lundblad",
+      "Adam V. Reed"
+    ],
+    "abstract": "We document the existence of commonality in equity lending fees and show that it represents an important limit to arbitrage. The common component of loan fees explains a large share of variation in borrowing costs, and high loan fees are especially sensitive to this common component. Loan fee commonality is associated with several asset pricing and macroeconomic variables, suggesting that it reflects economically meaningful states of the world. We further document a strong relationship between systematic loan fee volatility and both low future returns and reduced price efficiency. Decomposing loan fee commonality into demand and supply components reveals that both forces contribute materially to systematic movements in borrowing costs, validating a fee-based measurement approach that naturally aggregates information from both sides of the lending market. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07802 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/mnsc.2024.07802",
+    "url": "https://openalex.org/W3105537103",
+    "open_access": true,
+    "cited_by_count": 2,
+    "topics": [
+      "Financial Markets and Investment Strategies",
+      "Financial Analysis and Corporate Governance",
+      "Banking stability, regulation, efficiency"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "Taking It Easy: Choosing Practice of Suboptimal Difficulty",
+    "authors": [
+      "Samantha Horn",
+      "Angela Lee Duckworth",
+      "Zhaoying Liu",
+      "George F. Loewenstein"
+    ],
+    "abstract": "New technologies increase opportunities and pressures to learn new skills. Research on “desirable difficulties” has shown, however, that learners are often poor judges of the efficacy of alternative strategies for learning—for example, they fail to appreciate that spacing experiences with a task out over time will enhance learning. Focusing specifically on task difficulty, we examine whether learners choose tasks of appropriate difficulty to maximize learning, and if not—as we find—why they fail to do so. Study 1 (n = 1,810) shows that easy practice is the most common choice in a mirror-tracing task, even though hard practice produces better postpractice performance. Study 2 (n = 1,916), which varies the financial returns to task performance, finds little evidence that effort aversion is the main driver of suboptimal choice of practice tasks. Studies 3 (n = 1,164) and 4 (n = 1,449) show that, on average, participants believe easier practice will produce better performance, contrary to the actual returns to difficulty. When judging others’ practice rather than their own, most participants also fail to identify hard practice as most effective, and their explanations are consistent with mistaking subjective fluency for learning (Study 5; n = 278). Experimentally shifting beliefs about the returns to hard practice increases hard-practice choice, providing causal evidence that beliefs shape practice decisions (Study 6; n = 723). Finally, allowing learners to adjust difficulty over time does not lead to greater performance improvements than practicing with hard tasks from the start (Study 7; n = 760). This paper was accepted by Yan Chen, behavioral economics and decision analysis. Funding: A. L. Duckworth acknowledges support from the Walton Family Foundation. The authors thank the Wharton Behavioral Lab for financial support for this research. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.04076 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/mnsc.2022.04076",
+    "url": "https://openalex.org/W4321073942",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Decision-Making and Behavioral Economics",
+      "Memory Processes and Influences",
+      "Sport Psychology and Performance"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "The Aggregated Equity Risk Premium",
+    "authors": [
+      "Vitor Azevedo",
+      "Christoph Riedersberger",
+      "Mihail Velikov"
+    ],
+    "abstract": "This paper introduces a bottom-up approach to predicting the equity risk premium that first estimates expected returns on individual stocks before aggregating them to the market level. Traditional approaches aggregate firm-level predictors before forecasting, discarding the conditional variation that makes firm-level prediction powerful. Our deep-learning combination forecast (DLCF) avoids this information loss by averaging stock-level return predictions from neural networks of varying complexity, trained on a comprehensive two-dimensional feature set of postpublication firm-level characteristics and macroeconomic variables. The DLCF achieves an out-of-sample [Formula: see text] of 2.74% from 2000 to 2021, a period over which standard aggregate predictors and their combinations largely fail to beat the historical average. A simple DLCF-based market-timing strategy yields a net cumulative return more than double that of buy-and-hold, with gains concentrated during economic downturns and high-friction regimes. This paper was accepted by Kay Giesecke, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.01613 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/mnsc.2025.01613",
+    "url": "https://openalex.org/W4407326016",
+    "open_access": true,
+    "cited_by_count": 1,
+    "topics": [
+      "Financial Markets and Investment Strategies",
+      "Stock Market Forecasting Methods",
+      "Financial Analysis and Corporate Governance"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+    "authors": [
+      "Chiara Farronato",
+      "Andrey Fradkin",
+      "Tesary Lin"
+    ],
+    "abstract": "We study how cookie-consent design affects consumer welfare using a framed field experiment that randomizes consent banners. We examine three margins: visual nudges, defaults when users dismiss banners, and whether consent is set at the website or browser level. Visual changes have little effect, but deliberate obstruction such as hiding “reject all” substantially shifts choices. Because many users close banners, welfare depends on both the website default and users’ beliefs about defaults. We estimate a model of consumer choice. The model estimates show that, when consent is requested on a site-by-site basis, the optimal design eliminates obstructions and aligns defaults with the majority preference. Relative to this optimum, typical U.S. consent practices cost 20% of surplus through obstruction, and typical European Union consent practices decrease surplus by 6%. Correcting users’ beliefs about website default raises surplus by 15% compared with the optimal site-by-site consent. The largest welfare gains, however, come from replacing site-by-site consent with browser-level consent as this helps consumers avoid the time costs of making repeated consent decisions. This paper was accepted by Duncan Simester, marketing. Funding: This work was supported by the Internet Society Foundation [Grant G-202110-05094] and Boston University’s Digital Business Institute. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05405 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/mnsc.2025.05405",
+    "url": "https://openalex.org/W4412422804",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Privacy, Security, and Data Protection",
+      "Decision-Making and Behavioral Economics",
+      "Consumer Market Behavior and Pricing"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks",
+    "authors": [
+      "Filippo De Marco",
+      "Nicola Limodio"
+    ],
+    "abstract": "We study how non-destructive climate shocks affect local economic activity and credit markets. Our empirical setting exploits El Niño, a recurrent and imperfectly predictable shock to temperature and precipitation across U.S. counties. El Niño reduces crop yields, house prices, and mortgage lending in counties exposed to hotter and drier conditions, reducing economic activity in agricultural counties. Banks more exposed to hotter and drier counties contract assets and lending. A post-LASSO analysis identifies operating leverage as a key margin of climate resilience: banks with lower fixed costs tied to physical infrastructure are less exposed to this climate shock. JEL: G21, Q54, G28",
+    "journal_name": "Review of Finance",
+    "journal_abbr": "RoF",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1093/rof/rfag065",
+    "url": "https://openalex.org/W7254364142",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Banking stability, regulation, efficiency",
+      "Sustainable Finance and Green Bonds",
+      "Monetary Policy and Economic Impact"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Online Decision Making with Local Differential Privacy",
+    "authors": [
+      "Yuxuan Han",
+      "Zhipeng Liang",
+      "Yang Wang",
+      "Jiheng Zhang"
+    ],
+    "abstract": "Better Decisions While Protecting Privacy Personalized services use information about users to make better decisions, but sharing that information can put privacy at risk. “Online Decision Making with Local Differential Privacy” develops methods that learn from information with noise added before it is shared. This protects users even when they do not trust the service provider with their raw data. The challenge is to keep improving decisions despite the extra noise, without making computation too costly. The methods use simple updates as users arrive, balancing the need to try new options with choosing those that appear best. The study gives guarantees for privacy and learning performance, and tests the methods using simulated data and online lending data. It shows how privacy protection can be built into the learning process. The results can help guide the design of recommendation systems, online advertising, and other services that learn from personal information.",
+    "journal_name": "Operations Research",
+    "journal_abbr": "OR",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/opre.2024.0984",
+    "url": "https://openalex.org/W3166586424",
+    "open_access": true,
+    "cited_by_count": 11,
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Advanced Bandit Algorithms Research",
+      "Privacy, Security, and Data Protection"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Inventory Productivity and Carbon Emissions in Retailing",
+    "authors": [
+      "Nikolay Osadchiy"
+    ],
+    "abstract": "Problem definition: Higher inventory productivity is thought to be associated with lower carbon emissions and waste. We test this conventional wisdom using granular emissions data from CDP. Methodology/results: Pairing emissions data with firms’ financials, we show that most of the emission reduction benefits emerge organically with the scale of operations. Using causal inference techniques, we show that, absent the scale, an external shock to inventory productivity results in higher emission intensity in aggregate across scopes, in Scope 3, and its category of purchased goods and services. The effect on Scope 2 emissions is negative and null in Scope 1. The effect is concentrated in the nonessential retail segments, excluding food and beverage, and health and personal care retailers. Managerial implications: All else kept equal, a higher inventory productivity trades off associated profitability benefits with upstream carbon emissions, particularly in the Scope 3 category of purchased goods and services, underscoring the need for holistic implementation of lean practices. We explore the feasibility of carbon pricing as a mechanism to shift the retailers’ calculus to the dual objective of profit maximization and minimization of environmental impact. History: This paper has been accepted as part of the Manufacturing & Service Operations Management Special Issue on Responsible Retail Operations. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2025.0660 .",
+    "journal_name": "Manufacturing & Service Operations Management",
+    "journal_abbr": "MSOM",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/msom.2025.0660",
+    "url": "https://openalex.org/W4413263526",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Sustainable Supply Chain Management",
+      "Supply Chain and Inventory Management",
+      "Environmental Sustainability in Business"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "OM Forum—Converging Research Streams for Relevance: An Impact Agenda for OM",
+    "authors": [
+      "ManMohan S. Sodhi",
+      "Elliot Bendoly",
+      "Christopher S. Tang",
+      "Hau Lee",
+      "Scott Webster"
+    ],
+    "abstract": "Problem definition: Fully understanding a phenomenon, possibly to address complex societal or business needs, requires “convergence” across multiple research streams, each with a distinct theoretical and methodological focus on its aspects. Yet such convergence receives limited formal recognition in scholarly publishing, resulting in weak incentives for scholars to pursue integrative work. Methodology/results: We conceptualize the research corpus as evolving “research streams” shaped primarily by refinement and divergence: scholars refine and extend prior work within streams while occasionally diverging to explore new lines of inquiry inspired by developments within OM or adjacent disciplines. We highlight a complementary process, convergence, as the deliberate integration of theories, methods, or findings from two or more research streams. With individual research streams focused on specific aspects of the overall phenomenon of interest, convergent research can generate impact and novelty by examining the phenomenon more holistically. However, current review and publication processes disproportionately reward refinement, and, to a lesser extent, divergence, while offering weak incentives and lacking clarity in evaluating convergent research. Implications: Convergence requires spanning research streams by context, theory, or method, which in turn demands ability, motivation, and opportunity from researchers. Editors and journals should play a central role by recognizing, legitimizing, and actively encouraging convergent research alongside refinement and divergence. Doctoral training and senior scholars should similarly emphasize not only identifying gaps within streams but also integrating across them to generate a holistic understanding of complex, real-world problems.",
+    "journal_name": "Manufacturing & Service Operations Management",
+    "journal_abbr": "MSOM",
+    "publication_date": "2026-12-24",
+    "doi": "https://doi.org/10.1287/msom.2026.0092",
+    "url": "https://openalex.org/W7254315424",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Interdisciplinary Research and Collaboration",
+      "Publishing and Scholarly Communication",
+      "Business Strategies and Management Research"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Stakeholder orientation and the odds of being acquired",
+    "authors": [
+      "Emanuele Luca Maria Bettinazzi",
+      "Olga Voronina Hawn"
+    ],
+    "abstract": "Research Summary This study examines how a firm's stakeholder orientation influences its likelihood of being targeted for an acquisition from the acquirer's perspective. We argue that this relationship is negative because intangible, socially complex stakeholder‐based resources pose difficulties for external evaluation (information mechanism) and transfer and integration post‐acquisition (combination mechanism). Using a longitudinal sample of 3669 U.S.‐listed firms, we find support for our theory, with additional analyses of several deal‐, acquirer‐, and target‐level boundary conditions providing evidence consistent with both the information and combination mechanisms. The study contributes to corporate strategy research by integrating stakeholder and resource‐based view literatures, showing that higher stakeholder orientation is associated with lower marketability to potential buyers and providing evidence consistent with information and combination difficulties as possible explanations for this relationship. Managerial Summary Firms with higher stakeholder orientation—such as Burt's Bees, Whole Foods, and Ben & Jerry's—are often celebrated as acquisition successes, yet it remains unclear whether they are actually more or less likely to become acquisition targets in the first place. Despite being attractive candidates in principle, in a large sample of U.S. public firms over a 20‐year period we find that on average, firms with higher stakeholder orientation are less likely to be targeted. Our analyses suggest two possible reasons: acquirers may find stakeholder‐based resources difficult to evaluate before acquisition and difficult to recombine afterward. These hurdles appear easier to overcome when targets receive analyst coverage, have more highly stakeholder‐oriented peers and common institutional investors, and when acquirers are themselves more stakeholder‐oriented or experienced.",
+    "journal_name": "Strategic Management Journal",
+    "journal_abbr": "SMJ",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1002/smj.70166",
+    "url": "https://openalex.org/W7254148798",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Corporate Finance and Governance",
+      "Corporate Social Responsibility Reporting",
+      "International Business and FDI"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Early Environmental Shocks and Organizational Reconfiguration in High-Growth Ventures",
+    "authors": [
+      "Sunasir Dutta",
+      "Pyung Nahm",
+      "Luis Adrian Rios"
+    ],
+    "abstract": "We study whether shocks from local natural disasters can leave durable organizational traces in young high-growth ventures. In principle, such firms may be relatively resilient to localized disruption because they are designed to scale beyond local markets and rely heavily on knowledge-based assets. We examine this possibility using a panel of 19,984 U.S. startups founded between 1985 and 2010 that subsequently received venture financing. We identify ventures whose founding counties experience natural disasters within 12 months of founding using Federal Emergency Management Agency Major Disaster Declarations. Ventures exposed to disasters at an early stage exhibit higher subsequent failure hazards and no general advantage in follow-on financing, yet show higher initial public offering hazards in favorable market windows, a pattern consistent with greater responsiveness to opportunities requiring substantial organizational reconfiguration. Descriptive employee-level evidence further documents differences in organizational structure and composition consistent with greater retained fluidity among exposed ventures. Drawing on organization design and imprinting theory, we interpret these patterns as consistent with the possibility that disasters function as forcing environments that entrench early stage coordination features such as flatness, role fluidity, and broader expertise that would otherwise attenuate as ventures mature. These durable organizational traces may, in turn, shape ventures’ subsequent capacity for reconfiguration. We discuss implications for organizational adaptation, imprinting, entrepreneurial geography, and organizational responses to crises. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2023.18371 .",
+    "journal_name": "Organization Science",
+    "journal_abbr": "OrgSci",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1287/orsc.2023.18371",
+    "url": "https://openalex.org/W7220410857",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Entrepreneurship Studies and Influences",
+      "Innovation and Knowledge Management",
+      "Private Equity and Venture Capital"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "How Firms Respond to Carbon Taxation",
+    "authors": [
+      "Arzi Adbi",
+      "Xiaoteng Wu"
+    ],
+    "abstract": "Although environmental regulations can incentivize firms to reduce emissions, how firms adapt may depend not only on their organizational characteristics but also on the physical realities of their assets. This paper examines how multinational spread, an organizational feature in which firms own and manage similar production activities across countries, and the physical asset characteristics of production facilities jointly shape firms’ responses to carbon taxation. Using global, real-time satellite data on carbon emissions from 882 steel plants across 67 countries over 96 months (January 2015 to December 2022), we analyze operational adjustments firms can make to reduce carbon emissions: producing more cleanly by reducing emissions intensity of production or producing less by reducing asset utilization. We first examine how firms adapt to Canada’s carbon tax using a difference-in-differences (DID) design and then examine the impact of carbon taxes across countries using a stacked DID design. Our analysis reveals that, following Canada’s carbon tax, firms without multinational spread reduce carbon emissions primarily by lowering asset utilization; in contrast, firms with multinational spread additionally reduce emissions intensity of production. Importantly, our analysis of carbon taxes across countries shows that multinational spread alone does not dictate firm adaptation. Adaptation is fundamentally influenced by the physical technology on the ground: firms with multinational spread reduce emissions intensity of production and increase asset utilization at their clean (electric arc furnace) plants relative to dirty plants. Our study thus sheds light on how firms pursue different adaptation strategies at production facilities in response to carbon taxation. Funding: This work was supported by National Natural Science Foundation of China [Grant 72502010]; Singapore Ministry of Education [Grant T1 09/2025/115]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19313 .",
+    "journal_name": "Organization Science",
+    "journal_abbr": "OrgSci",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1287/orsc.2024.19313",
+    "url": "https://openalex.org/W7226039937",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Climate Change Policy and Economics",
+      "Energy, Environment, Economic Growth",
+      "Environmental Sustainability in Business"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Mistaking Progress for Understanding: Exogenous Trends and the Illusion of Learning",
+    "authors": [
+      "Quentin André",
+      "Bart de Langhe"
+    ],
+    "abstract": "To make effective choices, decision makers must learn from experience which cues predict desirable outcomes. This task becomes especially difficult when outcomes change over time for reasons unrelated to their choices. We show that positive exogenous trends can do more than impede learning: they can create an illusion of learning—unwarranted confidence that one understands which cues predict better outcomes. This illusion can arise when decision makers preferentially select options they expect to perform well—a positive test strategy—and observe outcomes only for the options they select. A spurious association between cues and outcomes will then emerge: participants will test cue configurations they expect to produce better outcomes, observe better outcomes, and conclude that they have identified predictive cues, even when the cues have no predictive value in the environment. We formalize this account in a model and test its predictions in a simulation, six experiments, and two conceptual replications. Across experiments, positive trends increased participants’ sense that they had learned, their confidence in specific cue-outcome relationships, and their belief that some objectively equivalent cue configurations would outperform others. These effects persisted when accurate learning was incentivized and exploration was costless, and when participants were warned that cues might not matter and that outcomes might improve independently of their choices. Encouraging positive testing strengthened the illusion, whereas encouraging negative testing attenuated it. These findings identify a structural source of overconfidence in understanding: the same trends that obscure what predicts success can make decision makers more certain that they have discovered it. This paper was accepted by Jack Soll, behavioral economics and decision analysis. Supplemental Material: The web appendix and data files are available at https://doi.org/10.1287/mnsc.2023.03419 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1287/mnsc.2023.03419",
+    "url": "https://openalex.org/W7254196332",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Decision-Making and Behavioral Economics",
+      "Experimental Behavioral Economics Studies",
+      "Advanced Causal Inference Techniques"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "How Understanding of Intimate Partner Violence Among UK 's South Asian Professional Women Impacts Their Work: A Bourdieusian Approach",
+    "authors": [
+      "Saleema Kauser",
+      "Marianna Fotaki"
+    ],
+    "abstract": "This article examines how UK‐born South Asian professional women interpret and respond to non‐physical forms of intimate partner violence (IPV) and how these understandings may transpose to work as well as how work inequalities reinforce or constrain their participation and voice. Drawing on in‐depth narratives from 32 participants, we mobilize Bourdieu's sociological work along with an intersectional framework to analyse how women's responses to harm in family, community, and religious contexts carry into work. We show how symbolic violence operates across intimate and professional domains, challenging conventional distinctions between the private and public spheres and conceptualizing intimate and organizational domains as interconnected social fields. We argue that Bourdieu's ideas, including dispositions of a habitus, power flows in the fields, and unspoken rules (doxa), shape how women (i) draw moral boundaries around violence, (ii) engage in strategic self‐silencing to protect their relationships and social belonging, and (iii) render endurance meaningful across home and work. These responses reflect neither passivity nor lack of awareness, but the unequal social conditions in which women negotiate competing expectations, vulnerabilities, and forms of recognition and resistance. The article highlights organizational consequences of gendered and racialized inequality and contributes to scholarship on intersectionality, organizational silence and IPV.",
+    "journal_name": "Journal of Management Studies",
+    "journal_abbr": "JMS",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1111/joms.70204",
+    "url": "https://openalex.org/W7254176852",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Intimate Partner and Family Violence",
+      "Gender Diversity and Inequality",
+      "Workplace Violence and Bullying"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Illusions of being sought for advice: Power, inflated meta-perceptions, and advice seeking",
+    "authors": [
+      "Velvetina Lim",
+      "Blaine D. Landis",
+      "Clarissa I. Cortland",
+      "Robert Wilhelm Krause"
+    ],
+    "abstract": "Research suggests that people with power resist external input, implying that they are also reluctant to seek it out. However, prior research focuses on advice that has already been provided, overlooking the possibility that power may also shape whether and from whom people seek advice. We propose that power shapes whom people approach for advice by leading them to act on a false premise about who has already sought advice from them. Drawing on a dependence view of power, we suggest that powerful people are prone to inflated advice meta-perceptions in which they mistakenly believe that a person has sought their advice, beyond what that person actually reports. These inflated meta-perceptions, in turn, lead powerful people to seek advice from the very individuals they falsely believe sought theirs. In two preregistered experiments, a field study in a manufacturing organization, a four-wave study of a student cohort, and a preregistered dyadic study, power predicted inflated advice meta-perceptions, which, in turn, predicted whom individuals approached for advice. We found support for these ideas above and beyond formal reporting relationships, mutual influence processes, endogenous network effects, multiple indicators of the perceived value of a potential advisor, and alternative mechanisms such as optimism and confidence. This research offers a new perspective on power and advice seeking by revealing an ironic pattern in which powerful people are drawn to seek advice from the very individuals they mistakenly believe have sought advice from them.",
+    "journal_name": "Organizational Behavior and Human Decision Processes",
+    "journal_abbr": "OBHDP",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1016/j.obhdp.2026.104542",
+    "url": "https://openalex.org/W7254207197",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Social Power and Status Dynamics",
+      "Job Satisfaction and Organizational Behavior",
+      "Decision-Making and Behavioral Economics"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Nicknaming Strategies for Autonomous Products",
+    "authors": [
+      "Jenny Lena Zimmermann",
+      "Emanuel de Bellis",
+      "Reto Hofstetter",
+      "Stefano Puntoni"
+    ],
+    "abstract": "As autonomous products increasingly take over tasks and decisions, questions arise about how consumers can maintain a sense of control over these products. This research examines nicknaming strategies for autonomous products as ways to increase perceived control and improve attitudes. A field survey and an analysis of web-scraped reviews show that consumer-created nicknaming (e.g., a consumer gives their robot vacuum the nickname “Robbie”) is positively associated with attitudes. Seven preregistered experiments show that nicknaming causally improves attitudes, with perceived control as one of several underlying mechanisms. The effect differs from that of anthropomorphizing the product or customizing its appearance (e.g., color). Importantly for managers, consumer-selected nicknaming (a consumer selects from a predefined list of nicknames) yields similar benefits to consumer-created nicknaming, whereas company-created nicknaming (the company assigns a nickname) produces weaker and less reliable benefits. In line with a control account, the nicknaming effect is attenuated for conventional (vs. autonomous) products and when nicknames signal high power (e.g., “Boss”) rather than low power (e.g., “Assistant”). These findings contribute to consumer research on new technologies and nicknaming and provide firms with a simple tool for marketing autonomous products.",
+    "journal_name": "Journal of Consumer Research",
+    "journal_abbr": "JCR",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1093/jcr/ucag045",
+    "url": "https://openalex.org/W7154971555",
+    "open_access": true,
+    "cited_by_count": 2,
+    "topics": [
+      "AI in Service Interactions",
+      "Consumer Behavior in Brand Consumption and Identification",
+      "Social Robot Interaction and HRI"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Divided Comfort Across the Audit Hierarchy: An Ethnographic Study of Carbon Emissions Limited Assurance",
+    "authors": [
+      "Camille Gaudy",
+      "Erica Pimentel",
+      "Bertrand Malsch",
+      "Charles H. Cho"
+    ],
+    "abstract": "Prior literature has examined the production of comfort in the reasonable assurance context, where vouching, tracing, and challenging a client's representations are key ingredients. This paper extends the audit literature by examining how auditors produce comfort in the limited assurance context, where they are expected to satisfy themselves through inquiry and analysis alone. Drawing on 9 months of ethnographic observations of the sustainability audit practices of two mid‐sized French audit firms, we investigate how comfort is produced in limited assurance mandates such as carbon emissions audits. Theoretically, we mobilize two complementary literatures: Archer's work on reflexivity and literature on comfort production in the audit process. Together, these literatures provide the analytical basis for understanding auditors' use of different types of reflexive deliberations as a space to reconcile their beliefs about what constitutes a good audit, the emotions encountered during the audit process, and the constraints of audit routines, on the path to achieving audit comfort in a limited assurance mandate. Our results show that comfort does not diffuse evenly throughout the engagement team. Rather, junior auditors and partners pursue comfort through parallel reflexive trajectories that culminate in opposing states: Partners achieve comfort, while junior auditors remain uncomfortable. We theorize this as a stratification of comfort across the audit hierarchy and show both how different modes of reflexivity shape comfort production and where reflexivity reaches its limits. Our paper provides rich empirical evidence of carbon emissions limited assurance engagements.",
+    "journal_name": "Contemporary Accounting Research",
+    "journal_abbr": "CAR",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1111/1911-3846.70108",
+    "url": "https://openalex.org/W7254200199",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Auditing, Earnings Management, Governance",
+      "Corporate Social Responsibility Reporting",
+      "Accounting and Financial Management"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "0DTE Option Pricing",
+    "authors": [
+      "Federico Maria Bandi",
+      "Nicola Fusari",
+      "Roberto Renò"
+    ],
+    "abstract": "We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictability.",
+    "journal_name": "The Journal of Finance",
+    "journal_abbr": "JF",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1111/jofi.70112",
+    "url": "https://openalex.org/W4384469838",
+    "open_access": true,
+    "cited_by_count": 25,
+    "topics": [
+      "Stochastic processes and financial applications",
+      "Financial Markets and Investment Strategies",
+      "Financial Risk and Volatility Modeling"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Why Are We Conscious? A Social Scientific Explanation",
+    "authors": [
+      "Chris Bidner",
+      "Patrick François"
+    ],
+    "abstract": "Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the study of equilibrium incentives governing the interaction of individuals. We formalize the notion of consciousness and show how it can emerge under specific conditions, despite having no effect on production, because of its social role in the process of securing desirable partners. The theory has novel empirical predictions that we examine, implications for animal consciousness, and implications for the emergence of conscious AIs.",
+    "journal_name": "The Quarterly Journal of Economics",
+    "journal_abbr": "QJE",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1093/qje/qjag066",
+    "url": "https://openalex.org/W7254167048",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Philosophy and Theoretical Science",
+      "Economic Theory and Institutions",
+      "Evolutionary Psychology and Human Behavior"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "How Tariffs Affect Trade Deficits",
+    "authors": [
+      "Iván Werning",
+      "Arnaud Costinot"
+    ],
+    "abstract": "We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.",
+    "journal_name": "The Quarterly Journal of Economics",
+    "journal_abbr": "QJE",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1093/qje/qjag065",
+    "url": "https://openalex.org/W7254203882",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Global trade and economics",
+      "Global Financial Crisis and Policies",
+      "Economic Theory and Policy"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "On the (In)Efficiency of Sustainability-Linked Loans",
+    "authors": [
+      "Guitian Liang",
+      "Vernon Ning Hsu",
+      "Guoming Lai",
+      "Yang Li"
+    ],
+    "abstract": "Problem definition: Sustainability-linked loans (SLLs) link loan pricing to sustainability performance targets and are intended to reward compliant firms with cheaper capital. Yet, evidence shows little reduction in borrowing spreads, mixed sustainability outcomes, larger loan sizes, and adoption concentrated among firms with low environmental, social, and governance risk; regulators also question incentive strength and target ambition. We ask how SLL incentives operate, why standard contracts lose effectiveness in competitive credit markets, and how they should be redesigned to preserve participation while achieving the highest sustainability level supported by consumer willingness to pay. Methodology/results: We develop a production-financing model in which sustainability investment raises consumer willingness to pay and production cost, while external borrowing creates a financing wedge. Standard SLLs operate through coercive, penalty-based commitment rather than cheaper capital: the discounted rate equals the ordinary-loan rate, while a high regular rate penalizes target failure. Without an attractive outside option, this threat redirects all borrower surplus toward sustainability, increasing effort and borrowing. With ordinary financing available, however, the participation constraint forces the SLL to preserve ordinary-loan profit, collapsing it to the ordinary-loan sustainability outcome. This enforcement-participation tension explains absent rate reductions, larger loans, selective adoption, and modest targets. Government subsidies restore participation but require precise calibration: insufficient subsidies induce underinvestment, whereas excessive subsidies induce overinvestment. We propose a refined SLL that pairs the target and penalty with a cash rebate offsetting the incremental financing wedge. It implements the highest sustainability level supported by consumer willingness to pay, while preserving ordinary-loan profits for both parties. It induces strictly higher effort than standard SLLs when financing frictions are severe and subsidized SLLs when subsidies are insufficient. Managerial implications: Effective sustainability-linked finance requires coordinating targets, enforcement, and financing-friction relief; nominal discounts or stronger penalties alone cannot sustain both sustainability effort and voluntary participation. History: This paper was selected as part of the 1RR initiative between the M&SOM Journal and the MSOM Society. This paper was part of the 2025 MSOM Supply Chain Management SIG Conference. Funding: G. Liang acknowledges financial support from the National Natural Science Foundation of China [Grants 72571113 and 72101097] and the Ministry of Education of China [Humanities and Social Sciences Grant 21YJC630071]. V. N. Hsu received research funding from the Hong Kong General Research Fund [Grant14506221]. Y. Li is supported in part by funding from the Social Sciences and Humanities Research Council of Canada [Insight Development Grant 430-2025-01431]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2026.0230 and https://ssrn.com/abstract=7573598 .",
+    "journal_name": "Manufacturing & Service Operations Management",
+    "journal_abbr": "MSOM",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1287/msom.2026.0230",
+    "url": "https://openalex.org/W4392687161",
+    "open_access": true,
+    "cited_by_count": 4,
+    "topics": [
+      "Sustainable Finance and Green Bonds",
+      "Corporate Social Responsibility Reporting",
+      "Credit Risk and Financial Regulations"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Exploiting Uncertainty About the Number of Competitors in Procurement Auctions",
+    "authors": [
+      "Nicolas Fugger",
+      "Elena Katok",
+      "Achim Wambach"
+    ],
+    "abstract": "Problem definition: Most auction models assume that bidders observe the number of competitors. In procurement practice, however, suppliers typically do not, whereas buyers often learn the number of participating suppliers before selecting the auction format. We investigate whether buyers benefit from exploiting this informational advantage or should instead commit to conducting a first-price auction regardless of the number of competitors. Methodology/results: We investigate this question theoretically and experimentally. Our theoretical analysis shows that asymmetric information about the number of suppliers affects bidding behavior. With risk-neutral suppliers, committing to a first-price auction and conditioning the auction format on the number of suppliers yield the same expected prices. With risk-averse suppliers, commitment is preferable because uncertainty induces more aggressive bidding. Conversely, conditioning the auction format becomes beneficial when suppliers fail to correctly infer the relationship between the buyer’s format choice and the realized level of competition, as captured by behavioral models such as cursed equilibrium reasoning. Our laboratory experiments provide evidence that buyers achieve significantly lower prices by committing to a first-price auction. We also observe behavioral patterns consistent with both risk aversion and cursed equilibrium reasoning. Suppliers bid more aggressively than the risk-neutral Nash equilibrium and fail to interpret the buyer’s auction format choice correctly. Managerial implications: Our work suggests that, contrary to some popular advice, buyers should refrain from attempting to condition the choice of the auction format based on the number of bidders. This finding is especially pertinent when suppliers are experienced and have learned to interpret the buyer’s format choice. Funding: This work was supported by the Deutsche Forschungsgemeinschaft [FOR 1371]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/msom.2024.1366 .",
+    "journal_name": "Manufacturing & Service Operations Management",
+    "journal_abbr": "MSOM",
+    "publication_date": "2026-12-23",
+    "doi": "https://doi.org/10.1287/msom.2024.1366",
+    "url": "https://openalex.org/W7242306588",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Auction Theory and Applications",
+      "Public Procurement and Policy",
+      "Supply Chain and Inventory Management"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "The Legacy of Informality in Firm Growth",
+    "authors": [
+      "Saul Estrin",
+      "Tomasz Marek Mickiewicz",
+      "Peng Zhang"
+    ],
+    "abstract": "We explore how a firm’s informal or formal origins shape its growth. We develop a stylised model to compare the growth of a formal firm that began informally with that of a firm established formally. The predictions we derive suggest that organisational learning is more limited in the informal than in the formal sector. In the empirical counterpart, using firm-level data from sub-Saharan Africa, we document a persistent size gap: a firm that starts as informal and then registers as formal remains smaller relative to born-formal firms. However, the results suggest that this gap narrows significantly in percentage terms after formalisation.",
+    "journal_name": "Entrepreneurship Theory and Practice",
+    "journal_abbr": "ETP",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/10422587261513043",
+    "url": "https://openalex.org/W7253990394",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Firm Innovation and Growth",
+      "Entrepreneurship Studies and Influences",
+      "Taxation and Compliance Studies"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews",
+    "authors": [
+      "Zengxiang Chen",
+      "Fengyan Cai",
+      "Haipeng Allan Chen",
+      "Lin Wang",
+      "Tong Wu"
+    ],
+    "abstract": "Online reviews often contain multiple emotional expressions, yet little is known about how the diversity of these expressions shapes consumer responses. Drawing on the Emotions as Social Information (EASI) model, this research proposes that emotional diversity serves as a social signal of reviewer sincerity and effort, increasing perceived review helpfulness and downstream consumer responses. Across large-scale field analyses and controlled experiments, emotionally diverse reviews are perceived as more helpful and exert greater influence on consumer behavior, including purchase intention and add-to-cart behavior. These effects are stronger when emotional expressions are grounded in human experience, as in organic rather than solicited reviews, and are attenuated when reviews are perceived to involve AI assistance. A final two-stage intervention study shows that a simple prompt can increase emotional diversity without changing consumers’ underlying evaluations, and that prompt-induced emotional diversity enhances perceived helpfulness and subsequently increases purchase intention. The findings identify emotional diversity as a consequential and actionable feature of consumer-generated content.",
+    "journal_name": "Journal of Marketing Research",
+    "journal_abbr": "JMR",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/00222437261521935",
+    "url": "https://openalex.org/W7254209191",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Digital Marketing and Social Media",
+      "Sentiment Analysis and Opinion Mining",
+      "Consumer Behavior and Marketing Influence"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "The Trust Dilemma: Do CEO Vulnerability Disclosures Attract or Alarm Individual Investors?",
+    "authors": [
+      "Farzaneh Mahmoudi",
+      "Nicholas Seybert"
+    ],
+    "abstract": "Prior research in management and organizational behavior investigates how leaders' disclosure of personal vulnerability influences subordinates and team members, revealing that vulnerability is powerful in fostering genuine connections within teams. Despite this employee‐centric evidence, no prior study examines the effects of leader vulnerability disclosure on external stakeholders, nor in financial contexts. We conduct four experiments to investigate the effect of CEO vulnerability disclosure on investor judgments. In our first experiment, we find that a CEO's disclosure of personal vulnerability increases investor trust, leading to higher assessments of investment attractiveness when the CEO issues a forecast substantially higher, rather than only slightly higher, than the financial analysts' consensus forecast. Our second experiment replicates this vulnerability effect using an alternative form of vulnerability disclosure in a different setting. Because such optimistic guidance is likely to lead to future disappointment, we conduct a third experiment to examine the impact of disclosed vulnerability on investor reactions to good and bad news realizations. Consistent with psychology theory, while bad news elicits a strong negative reaction from investors, CEO disclosure of vulnerability mitigates this response. Finally, our fourth experiment manipulates a company‐related vulnerability in the technology industry and finds that vulnerability disclosure in a bad‐news setting can backfire if it raises competence concerns. Collectively, our results suggest that disclosure of personal vulnerability leads investors to make a variety of inferences about CEO character, which in turn affect investment judgments.",
+    "journal_name": "Contemporary Accounting Research",
+    "journal_abbr": "CAR",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1111/1911-3846.70112",
+    "url": "https://openalex.org/W4407740264",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Auditing, Earnings Management, Governance",
+      "Corporate Finance and Governance",
+      "Financial Markets and Investment Strategies"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Issue Information",
+    "authors": [],
+    "abstract": "",
+    "journal_name": "Contemporary Accounting Research",
+    "journal_abbr": "CAR",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1111/1911-3846.70109",
+    "url": "https://openalex.org/W7253954112",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC",
+    "authors": [],
+    "abstract": "The purpose of the CAR Reviewer Recognition Program is to annually recognize reviewers, nominated by the Editors, who regularly perform exceptionally high-quality and timely reviews. CAR has a long-standing tradition of providing thoughtful and constructive reviews, so to receive recognition under this program is a very noteworthy accomplishment. Of the 564 individuals who submitted high-quality reviews from June 1, 2025, to June 1, 2026, the 19 listed below were selected by the Editors as being especially worthy of receiving recognition. Congratulations and thank you to each of them!",
+    "journal_name": "Contemporary Accounting Research",
+    "journal_abbr": "CAR",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1111/1911-3846.70106",
+    "url": "https://openalex.org/W7253970019",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Investor activism and the green transition",
+    "authors": [
+      "Sebastian Gryglewicz",
+      "Simon Mayer",
+      "Erwan Morellec"
+    ],
+    "abstract": "",
+    "journal_name": "Journal of Financial Economics",
+    "journal_abbr": "JFE",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1016/j.jfineco.2026.104427",
+    "url": "https://openalex.org/W4389124960",
+    "open_access": true,
+    "cited_by_count": 12,
+    "topics": [
+      "Sustainable Finance and Green Bonds",
+      "Corporate Finance and Governance",
+      "Corporate Social Responsibility Reporting"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Employee Health and Firm Performance",
+    "authors": [
+      "Daniel A. Rettl",
+      "Alexander Schandlbauer",
+      "Mircea Trandafir"
+    ],
+    "abstract": "Using administrative data on the universe of private firms in Denmark, we find that even temporary and small health shocks to employee health like seasonal influenza can significantly reduce firm profitability. The effects are driven by labor-intensive firms and decrease in firm size and financial flexibility, suggesting that firms that are better able to shift resources can insulate themselves better. Our results indicate that employees are shielded from these negative effects, while owners (especially of small firms) see reduced dividends. Back-of-the-envelope calculations propose that all but the largest firms may benefit from subsidizing vaccination programs for their employees.",
+    "journal_name": "Journal of Financial and Quantitative Analysis",
+    "journal_abbr": "JFQA",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1017/s0022109026103639",
+    "url": "https://openalex.org/W4226210271",
+    "open_access": true,
+    "cited_by_count": 6,
+    "topics": [
+      "Corporate Finance and Governance",
+      "Firm Innovation and Growth",
+      "Workplace Health and Well-being"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Precautionary Mismatch",
+    "authors": [
+      "Jincheng (Eric) Huang",
+      "Xincheng Qiu"
+    ],
+    "abstract": "We document that poorer workers are more mismatched with their jobs. We develop a model with two-sided heterogeneity, search frictions, and incomplete markets, in which precautionary motives lead poor workers to exit unemployment faster by accepting a wider range of jobs—precautionary mismatch. Calibrating the model to the US economy, we find that mismatch lowers aggregate labor productivity by about 3%, of which precautionary mismatch accounts for roughly one-fifth.",
+    "journal_name": "The Review of Economic Studies",
+    "journal_abbr": "ReStud",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1093/restud/rdag143",
+    "url": "https://openalex.org/W7253959192",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Labor market dynamics and wage inequality",
+      "Economic theories and models",
+      "Education and Labor Relations"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: Customization vs. Standardization: How Congestion and Capacity Shape Product Coexistence",
+    "authors": [
+      "Myron Benioudakis",
+      "Michalis Deligiannis",
+      "Apostolos N. Burnetas",
+      "George Liberopoulos"
+    ],
+    "abstract": "Personalization creates a fundamental trade-off between the higher value of customized products and the price and delay required to obtain them. We study this trade-off in a market with a make-to-order firm offering a customized product through a congested single-server system and a make-to-stock firm offering an immediately available standardized substitute. Customers differ in their valuation of customization and strategically choose between the two products or balk, taking congestion into account. We characterize customer equilibrium and market outcomes under competition and cooperation and under two analytical benchmarks: social welfare maximization and zero-profit regulation implemented through marginal-cost pricing. When both products coexist, the make-to-stock price determines total market participation, whereas the price difference between the make-to-order and make-to-stock products, together with congestion, determines how participating demand is allocated between customization and standardization. This separation of the participation and allocation margins yields threshold conditions determining whether the two products coexist or the standardized product is excluded. Comparing these thresholds establishes a hierarchy: competition is most conducive to coexistence, social welfare maximization is intermediate, while cooperation and zero-profit regulation require more favorable conditions for the standardized product to remain active. The same conditions also reveal an asymmetric role for operational capacity. Greater make-to-stock storage capacity lowers the standardized product’s unit cost, supports coexistence, and expands total output whenever both products remain active. Greater make-to-order production capacity reduces congestion and can instead crowd out the standardized product; while both products remain active, it expands total output under competition but reallocates demand toward customization in the other three environments. Thus, operational improvements can alter market structure itself rather than merely prices, output, or market shares.",
+    "journal_name": "Production and Operations Management",
+    "journal_abbr": "POM",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/10591478261521716",
+    "url": "https://openalex.org/W4409224637",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Supply Chain and Inventory Management",
+      "Product Development and Customization",
+      "Consumer Market Behavior and Pricing"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: Manufacturer Encroachment with Partial Vertical Ownership",
+    "authors": [
+      "Lina Bao",
+      "Dingyi Yao",
+      "Xiaole Wu",
+      "Zhennan Yuan"
+    ],
+    "abstract": "This paper studies the manufacturer’s encroachment strategy in the presence of partial vertical ownership (PVO). Specifically, we consider a two-tier supply chain, in which a downstream retailer holds partial ownership of its upstream manufacturer. Two types of ownership structure are explored: non-controlling PVO and controlling PVO. In each scenario, we build a stylized model and show that the PVO structures reshape the manufacturer’s equilibrium encroachment strategies. Relative to a fully decentralized supply chain, the ownership structure generates a coordination effect that lowers the retailer’s wholesale payment and expands her order quantity in the indirect channel. This effect makes the manufacturer less likely to encroach but more inclined to leverage this option as a credible threat, unless the direct selling cost is sufficiently low. In contrast to the conventional wisdom that the encroachment option is beneficial, we find that the encroachment value for the manufacturer hinges critically on the ownership structure. With the non-controlling PVO, the manufacturer may suffer a profit loss from possessing the encroachment option if the retailer’s ownership is relatively high. Such an encroachment trap, however, does not exist under the controlling PVO structure. Our analysis further reveals that the classic insight, that the retailer can only benefit from the encroachment option with a substantive sales advantage, no longer applies under the partial ownership structure. More interestingly, the bright side of encroachment for the retailer reveals contrasting patterns under the two PVO structures. Finally, we also derive implications for the system profit, consumer surplus and social welfare. These findings shed light on the encroachment incentives and implications from a novel perspective.",
+    "journal_name": "Production and Operations Management",
+    "journal_abbr": "POM",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/10591478261521696",
+    "url": "https://openalex.org/W7254174268",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Supply Chain and Inventory Management",
+      "Sustainable Supply Chain Management",
+      "Merger and Competition Analysis"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: Does Consumer Privacy Protection Always Hurt Companies? Evidence from Apple’s App Tracking Transparency Policy",
+    "authors": [
+      "Wei Miao",
+      "Chen Lin",
+      "Yiting Deng",
+      "Jeongwen Chiang"
+    ],
+    "abstract": "Privacy regulations increasingly constrain the data inputs that power data-driven operations, raising a fundamental question for operations managers: does restricting data access necessarily degrade firm revenues? We empirically examine this question using Apple’s App Tracking Transparency (ATT) policy as a change in a firm’s data environment: ATT arrives within the iOS 14.5 update as a platform policy that restricts the cross-app third-party inputs of the firm’s demand and promotion management while leaving its first-party transaction records available. Leveraging transaction data from a leading coffee chain in China, we regard iPhone users as the treatment group and Android users as the control group, and estimate a causal forest model within a difference-in-differences design. Contrary to the view that privacy-induced restrictions on customer information necessarily reduce demand, we find that iPhone users increased their weekly spending, order frequency, and items purchased relative to comparable Android users following the ATT implementation. The effects are particularly pronounced among individuals with fewer enabled app permissions, who may be more privacy-sensitive. The positive effects are weaker for customers with shorter tenure and less pre-treatment coupon use, a pattern that is consistent with, though not unique to, differences in accumulated first-party customer history. Complementary evidence from an online randomized experiment shows that, relative to a no-disclosure control, a tracking disclosure without a choice increases awareness of cross-app tracking and reduces trust, perceived control, and purchase intention. Conditional on this disclosure, adding an option to disallow app tracking increases perceived control and returns purchase intention to the control level without restoring trust; this recovery in purchase intention is concentrated among participants who report greater privacy sensitivity. Together, the findings show that reduced third-party data access need not translate mechanically into lower realized demand: the net response can combine the information available to customer-facing operations with how customers respond to the governance of their data.",
+    "journal_name": "Production and Operations Management",
+    "journal_abbr": "POM",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/10591478261521244",
+    "url": "https://openalex.org/W7254182369",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Privacy, Security, and Data Protection",
+      "Consumer Market Behavior and Pricing",
+      "Digital Marketing and Social Media"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "EXPRESS: Design of a Non-Profit Telehealth-to-Hospital System for Specialized Services",
+    "authors": [
+      "金岚",
+      "Hui Zhao",
+      "Nicholas C. Petruzzi",
+      "Yuting Yuan",
+      "Sheridan Miyamoto"
+    ],
+    "abstract": "Reliable and equitable access to specialized public healthcare services is a challenge for society. We investigate the optimal design of a Telehealth-to-Hospital (T2H) system for a non-profit center that provides such a service to participating hospitals. If a hospital chooses to participate in the center’s system, then all patients visiting the hospital in need of the specialized service are treated remotely by the telehealth center with coordination from the hospital. The center’s design problem is to determine the service timeliness, two-part hospital fee policy, and corresponding staffing level to maximize total patient welfare subject to service, cost, and hospital participation constraints. This problem is inspired by a telehealth center that provides treatment for victims of sexual assault. We develop a two-stage Stackelberg game, first, to determine the center’s optimal solution and, second, to analyze the nuanced implications for external funding, which helps provide such services. Our calibrated numerical study based on real data complements our analytical results with additional insights. To the best of our knowledge, this is among the first studies designed to address the salient tradeoffs and financial challenges of a non-profit T2H telehealth system for specialized healthcare services. Among other things, our research demonstrates how efficient levels of external funding paired with well-designed fees can improve patient welfare through timely access to high-quality specialized healthcare services. Our work develops a much-needed model framework to provide these expensive yet critical public healthcare services to society.",
+    "journal_name": "Production and Operations Management",
+    "journal_abbr": "POM",
+    "publication_date": "2026-12-22",
+    "doi": "https://doi.org/10.1177/10591478261520815",
+    "url": "https://openalex.org/W7254185225",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Telemedicine and Telehealth Implementation",
+      "Supply Chain and Inventory Management",
+      "Health Services Management and Policy"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Makerspaces and their value for regional firm formation",
+    "authors": [
+      "Vera Jahn",
+      "Matthias Weiß"
+    ],
+    "abstract": "Despite the rising interest in the role makerspaces play in entrepreneurial activity, academic research on their effectiveness in stimulating firm formation lags behind their proliferation. This study addresses this gap by quantitatively assessing the relationship between the number of makerspaces and firm formation across German counties over 15 years. Moreover, it explores regional ecosystem characteristics potentially influencing the effect of makerspaces. Our findings demonstrate an overall positive relationship between the number of makerspaces and firm formation in a county. Additional analyses suggest that this relationship is contingent on regional ecosystem characteristics in that counties with higher levels of entrepreneurial potential tend to benefit more strongly from (additional) makerspaces. Implications for theory and policymakers are discussed.",
+    "journal_name": "Journal of Business Venturing",
+    "journal_abbr": "JBV",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1016/j.jbusvent.2026.106683",
+    "url": "https://openalex.org/W7253848399",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Entrepreneurship Studies and Influences",
+      "Cultural Industries and Urban Development",
+      "Firm Innovation and Growth"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time",
+    "authors": [
+      "Jack Lewis Fraser",
+      "Pınar Özcan"
+    ],
+    "abstract": "Machine learning capabilities have become important strategic assets, yet little is known about how their technical characteristics affect the competitive advantage of the firms that build them. Through an inductive, multicase study tracking six early-stage machine learning ventures in an accelerator program, we explore how their phases of specialization and exploration may be constrained by properties of the underlying technology. Our findings show how training data, learning paradigms, and model outputs depend on one another and on the applications they serve, and how these relationships change over time. This interdependence shapes firms’ growth paths, alternately expanding or limiting the strategic options available to them. Characteristics that confer an early competitive advantage can constrain later growth. We discuss the implications for strategy research on competitive advantage and path dependence in machine learning ventures.",
+    "journal_name": "Organization Science",
+    "journal_abbr": "OrgSci",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/orsc.2022.17147",
+    "url": "https://openalex.org/W7225745175",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Innovation and Knowledge Management",
+      "Digital Platforms and Economics",
+      "Corporate Strategy and Business Model Case Studies"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Wrongdoers or Saviors? Chief Executive Officer (CEO) Activism, Media Partisanship, and the Media’s Construction of CEO Infamy and Celebrity",
+    "authors": [
+      "G. Alessandra Rizzi",
+      "Vilmos F. Misangyi"
+    ],
+    "abstract": "This study advances research on social evaluations by theorizing how partisan media construct chief executive officer (CEO) infamy through dramaturgical logics distinct from those underlying CEO celebrity. Moving beyond conceptualizations of infamy as merely negative celebrity, we argue that infamy emerges through simple melodramatic narratives casting CEOs as wrongdoers, whereas celebrity involves more complex dramatized narratives portraying CEOs as saviors. Focusing on CEOs’ liberal sociopolitical activism—a visible, ideologically charged action that departs from conventional executive roles—we theorize that this behavior generates divergent constructions in partisan media: infamy in conservative outlets and celebrity in liberal outlets. We further argue that activism more readily generates infamy than celebrity because melodramatic narratives are simpler to construct and negative deviance is more readily perceived than positive deviance. We examine two moderators of these relationships. Firm performance differentially shapes these constructions, with poorer performance intensifying conservative-media infamy and stronger performance amplifying liberal-media celebrity. CEO social media engagement, conversely, attenuates both by constraining traditional media’s narrative discretion and reducing activism’s newsworthiness. We develop a large language model–based annotation system capturing CEO-directed sentiment, role attributions, and dramaturgical narratives in media articles. Analyzing 91,608 articles covering 705 S&P 500 CEOs across 45 ideologically polarized U.S. media outlets between 2016 and 2022, we find broad support for our hypotheses across our main and extensive supplemental analyses. Our findings advance understanding of CEO infamy and social evaluations more generally by revealing how partisan media construct divergent social evaluations of the same executive behavior through distinct narrative processes. Funding: Funding was provided by the Smeal College of Business at Pennsylvania State University and the Neeley School of Business at Texas Christian University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19062 .",
+    "journal_name": "Organization Science",
+    "journal_abbr": "OrgSci",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/orsc.2024.19062",
+    "url": "https://openalex.org/W7226006400",
+    "open_access": false,
+    "cited_by_count": 2,
+    "topics": [
+      "Public Relations and Crisis Communication",
+      "News Media Framing and Political Communication",
+      "Media Influence and Politics"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "high"
+  },
+  {
+    "title": "Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab",
+    "authors": [
+      "Wilson Lin",
+      "Song‐Hee Kim",
+      "Jordan D. Tong"
+    ],
+    "abstract": "Algorithm aversion captures the idea that people may avoid algorithms even when the algorithm generally performs better than oneself. Other authors have theorized and presented experimental evidence that a cause of algorithm aversion is algorithm feedback asymmetry: People lose confidence in algorithms more quickly than in themselves after seeing them make the same mistake. We interpret and test this hypothesis using field data from more than 221,000 insulin-dosing decisions and fail to find support for it, with suggestive evidence instead in the opposite direction: Patients decrease algorithm use less after an algorithm mistake than they increase it after their own mistake. Two laboratory experiments reconcile this apparent contradiction by showing that these results reflect two phenomena. In one-shot decisions, we replicate the previous result that initial exposure to performance feedback reduces subsequent algorithm use relative to no feedback, which we call algorithm feedback-exposure asymmetry. In repeated decisions, however, we find no evidence of a corresponding dynamic algorithm feedback asymmetry against algorithms: People do not respond more negatively to the algorithm’s prior-period performance than to their own and may weakly favor the algorithm. Moreover, the algorithm feedback-exposure effect varies with elicited prior beliefs about the algorithm: It is strongest among participants with relatively favorable beliefs and is statistically insignificant among those with relatively low beliefs. Our findings suggest that people’s response to performance feedback does not uniformly generate algorithm aversion. Instead, its effects vary with decision context and prior beliefs, and in repeated settings, people may weakly favor the algorithm over the self. This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea (NRF-2025S1A3A2A07022526), as well as by the Institute of Management Research at Seoul National University. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.01338 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/mnsc.2025.01338",
+    "url": "https://openalex.org/W3207563609",
+    "open_access": true,
+    "cited_by_count": 15,
+    "topics": [
+      "Decision-Making and Behavioral Economics",
+      "Human-Automation Interaction and Safety",
+      "Experimental Behavioral Economics Studies"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "Switchback Experiments Under Geometric Mixing",
+    "authors": [
+      "Yu‐Chen Hu",
+      "Stefan Wager"
+    ],
+    "abstract": "The switchback is an experimental design that measures treatment effects by repeatedly turning an intervention on and off for a whole system. Switchback experiments are a robust way to overcome cross-unit spillover effects; however, they are vulnerable to bias from temporal carryovers. In this paper, we consider properties of switchback experiments in Markovian systems that mix at a geometric rate. We find that, in this setting, standard switchback designs suffer considerably from carryover bias: their estimation error decays as [Formula: see text] in terms of the experiment horizon T, whereas in the absence of carryovers, a faster rate of [Formula: see text] would have been possible. We also show, however, that judicious use of burn-in periods can considerably improve the situation and enable errors that decay as [Formula: see text]. Our formal results are mirrored in an empirical evaluation. This paper was accepted by Vivek Farias, data science. Funding: This work was supported by the National Science Foundation [Grant SES-2242876]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05538 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/mnsc.2024.05538",
+    "url": "https://openalex.org/W4294534050",
+    "open_access": true,
+    "cited_by_count": 78,
+    "topics": [
+      "Advanced Causal Inference Techniques",
+      "Simulation Techniques and Applications",
+      "Optimal Experimental Design Methods"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "Does Knowledge Protection Spur Common Ownership?",
+    "authors": [
+      "Jiaying Li",
+      "Jiajun Tao"
+    ],
+    "abstract": "This paper examines whether the quest for information sharing drives the rise in common ownership. Our empirical setting exploits a state-level trade secret protection law that creates information frictions by restricting the mobility of knowledgeable workers across firms. Using a difference-in-differences framework, we find that these information frictions significantly increase common ownership, particularly in industries with greater human capital dependence, employee mobility, and technology spillover potential. The effect is driven predominantly by long-term and active investors, who have stronger incentives to influence corporate strategies. We further show that increased common ownership under the Inevitable Disclosure Doctrine (IDD) is associated with improved innovation outcomes, stronger operating performance, and greater interfirm knowledge diffusion. Overall, our findings suggest that the need for information sharing can be an important driver of common ownership. This paper was accepted by Maria Guadalupe, business strategy Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00184 .",
+    "journal_name": "Management Science",
+    "journal_abbr": "MS",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/mnsc.2025.00184",
+    "url": "https://openalex.org/W4405023451",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Corporate Finance and Governance",
+      "Merger and Competition Analysis",
+      "Intellectual Property and Patents"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "Communicating ESG Outcomes to Employees: The Role of Language Formality in Shaping Employee–Firm Relationships",
+    "authors": [
+      "Kathryn Brightbill",
+      "Zhiping Mao",
+      "Todd A. Thornock"
+    ],
+    "abstract": "This study examines how the formality of language used to communicate the outcomes of environmental, social, and governance (ESG) initiatives shapes employees’ relationship with the firm. Drawing on communication accommodation theory, we argue that employees respond most favorably when managerial communication aligns with expectations regarding appropriate language use. We test this prediction using two experiments that manipulate ESG outcome (success vs. failure) and language formality (formal vs. informal) across two distinct ESG settings that differ in ethical intensity. In the low‐ethicality setting, informal language improves employee–firm relationships when the firm reports ESG success, whereas language formality has no clear effect when the initiative fails. In contrast, in the high‐ethicality setting, formal language improves employee–firm relationships when the firm reports ESG failure, while language formality does not significantly influence employee responses when the initiative succeeds. A supplemental experiment provides evidence consistent with the underlying mechanism by showing that participants hold different expectations about appropriate language formality when communicating ESG outcomes, supporting the idea that employee reactions depend on whether managerial communication aligns with these expectations. These findings identify language formality as a consequential feature of internal ESG communication and highlight its potential role as a low‐cost informal control mechanism. More broadly, they suggest that firms should align the formality of ESG communications with both the ethical intensity of the underlying issue and the outcome being communicated.",
+    "journal_name": "Contemporary Accounting Research",
+    "journal_abbr": "CAR",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1111/1911-3846.70110",
+    "url": "https://openalex.org/W7254001903",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Corporate Social Responsibility Reporting",
+      "Public Relations and Crisis Communication",
+      "Environmental Sustainability in Business"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion",
+    "authors": [
+      "Sasha Indarte"
+    ],
+    "abstract": "Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically documents that shared monitors can be an important source of contagion. Exploiting features of early sovereign bond markets (where underwriters acted as monitors of sovereigns) and new bond‐level data on defaults and prices, I find significant contagion: There is an additional 43% pass‐through of a defaulting bond's price decline to nondefaulting bonds when sharing an underwriter.",
+    "journal_name": "The Journal of Finance",
+    "journal_abbr": "JF",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1111/jofi.70111",
+    "url": "https://openalex.org/W2947935627",
+    "open_access": true,
+    "cited_by_count": 1,
+    "topics": [
+      "Credit Risk and Financial Regulations",
+      "Banking stability, regulation, efficiency",
+      "Global Financial Crisis and Policies"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Lending by Servicing: Monetary Policy Transmission through Shadow Banks",
+    "authors": [
+      "Isha Agarwal",
+      "Malin Hu",
+      "Raluca A. Roman",
+      "Keling Zheng"
+    ],
+    "abstract": "We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our estimates suggest that the servicing channel has dampened monetary policy transmission to aggregate mortgage lending. (JEL E52, G21, G23)",
+    "journal_name": "Review of Financial Studies",
+    "journal_abbr": "RFS",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1093/rfs/hhag111",
+    "url": "https://openalex.org/W7253812986",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Banking stability, regulation, efficiency",
+      "Monetary Policy and Economic Impact",
+      "Housing Market and Economics"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Investigating Instruments with Meta-Regressions",
+    "authors": [
+      "N. Aaron Pancost",
+      "Garrett Schaller"
+    ],
+    "abstract": "Instrumental variable (IV) estimates are typically much larger than their ordinary least squares (OLS) counterparts, often suggesting implausible values of the omitted variable bias. A meta-regression of OLS on IV estimates can resolve this puzzle by separating omitted variable bias from measurement error, detecting instrument invalidity, and assessing the relevance of heterogeneous treatment effects. We apply the meta-regression to three published papers. In the first two papers, omitted variable bias is quantitatively less important than measurement error; in the third paper, the instrument appears to be invalid. Our estimates imply that if heterogeneity is relevant, the IV estimates are irrelevant.",
+    "journal_name": "Journal of Financial and Quantitative Analysis",
+    "journal_abbr": "JFQA",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1017/s0022109026103652",
+    "url": "https://openalex.org/W4406213418",
+    "open_access": true,
+    "cited_by_count": 5,
+    "topics": [
+      "Advanced Causal Inference Techniques",
+      "Meta-analysis and systematic reviews",
+      "Spatial and Panel Data Analysis"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "The Macroeconomic Dynamics of Labor Market Policies",
+    "authors": [
+      "Erik G. Hurst",
+      "Patrick J. Kehoe",
+      "Elena Pastorino",
+      "Thomas Winberry"
+    ],
+    "abstract": "We develop a dynamic macroeconomic framework with worker heterogeneity, putty-clay adjustment frictions, and firm monopsony power to study the distributional impact of labor market policies over time. Our framework reconciles the well-known tension between low short-run and high long-run elasticities of substitution across inputs of production, especially among workers with different skills within a same education group. We use this framework to evaluate the effects of redistributive policies such as the minimum wage and the Earned Income Tax Credit. We argue that since these policies generate slow transition dynamics that can differ greatly in the short and long run, a serious assessment of their overall impact must take account of the entire time path of the responses they induce. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+    "journal_name": "Journal of Political Economy",
+    "journal_abbr": "JPE",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1086/743915",
+    "url": "https://openalex.org/W7204797298",
+    "open_access": true,
+    "cited_by_count": 5,
+    "topics": [
+      "Labor market dynamics and wage inequality",
+      "Monetary Policy and Economic Impact",
+      "Gender, Labor, and Family Dynamics"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": false,
+    "innovation_relevance": "low"
+  },
+  {
+    "title": "Online Review Generation in the Digital Age: A Meta-Analytic Study of Online Review Behavior",
+    "authors": [
+      "Hong Hong",
+      "Dapeng Xu",
+      "Xiaoquan Zhang"
+    ],
+    "abstract": "Online reviews shape consumer decisions, retailer strategies, and platform governance, yet research on what drives review generation has produced mixed findings. To reconcile this fragmentation, we conducted a meta-analysis of 154 independent samples from 152 empirical studies, synthesizing effect sizes linking 28 antecedent factors to 12 review features across different platforms and product categories. We distinguish rating attributes (e.g., rating, rating deviation) from nonrating attributes (e.g., text length, image inclusion). Our findings show that rating attributes are primarily driven by stable reviewer tendencies and market-level reputation cues, whereas nonrating attributes are mainly influenced by reviewer social embeddedness and platform engagement. We further identify critical boundary conditions—platform type (business-hosted versus third-party), goods type (service versus tangible), and cultural background (Asia versus North America)—that explain inconsistencies in prior research. For practitioners, retailers should prioritize credible quality signaling, monitor rating distributions, and tailor strategies to platform and goods contexts. Platforms can use design interventions, such as structured prompts and readability tools, to balance review richness and clarity, while transparently managing incentives to reduce bias. For policymakers, our evidence supports rating-calibration mechanisms and disclosure standards that sustain high-quality user-generated content. These insights help stakeholders foster trustworthy digital marketplaces.",
+    "journal_name": "Information Systems Research",
+    "journal_abbr": "ISR",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/isre.2024.1510",
+    "url": "https://openalex.org/W7235871990",
+    "open_access": false,
+    "cited_by_count": 0,
+    "topics": [
+      "Digital Marketing and Social Media",
+      "Consumer Behavior and Marketing Influence",
+      "Consumer Market Behavior and Pricing"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "medium"
+  },
+  {
+    "title": "RCS Approximations for Assortment Optimization with Sequential Consumer Behavior",
+    "authors": [
+      "Pin Gao",
+      "Yicheng Liu",
+      "Chenhao Wang",
+      "Zizhuo Wang"
+    ],
+    "abstract": "Problem definition: Consumers in digital marketplaces often inspect products sequentially and stop once they find a satisfactory option (Simon 1955). We study assortment optimization in this setting, allowing for stochastic product attention, heterogeneous reservation thresholds across consumers, and different levels of information about consumers’ evaluation orders. Methodology/results: We formulate the problem under the Sequential Click-based Multinomial Logit (SCM) model and establish that assortment decisions with provable performance guarantees can be obtained using a parsimonious Random Consideration Set (RCS) surrogate (Gallego and Li 2024). The resulting policies require only last-choice probabilities and available evaluation-order information, which can be computed in O(n) time in the unconstrained setting. They achieve an approximation guarantee of 0.75 when the evaluation order is known, 0.375 under the worst-case unknown-order regime, and 0.5 when the order is uniformly distributed. We establish these results using a linear programming approach and extend the framework to consumer impatience, more general utility distributions, and several related assortment settings. Using session-level data from five Trivago markets, SCM achieves the best predictive performance among six fitted choice models on all four reported metrics in every market. Relative to the strongest competing cross-market average for each metric, SCM reduces RMSE by 3.04% and increases the 1-hit score by 15.79 percentage points. Managerial implications: The RCS-based framework yields two managerial implications: (1) effective assortment decisions can be made using limited demand information; and (2) richer order information enables platforms to tailor assortments more closely to consumers’ evaluation sequences, whereas an order-independent heuristic provides a robust alternative when such information is unavailable.",
+    "journal_name": "Manufacturing & Service Operations Management",
+    "journal_abbr": "MSOM",
+    "publication_date": "2026-12-21",
+    "doi": "https://doi.org/10.1287/msom.2025.0795",
+    "url": "https://openalex.org/W4385502306",
+    "open_access": true,
+    "cited_by_count": 0,
+    "topics": [
+      "Supply Chain and Inventory Management",
+      "Consumer Market Behavior and Pricing",
+      "Optimization and Search Problems"
+    ],
+    "source": "openalex",
+    "in_ft50": true,
+    "in_utd24": true,
+    "innovation_relevance": "low"
+  }
+]
